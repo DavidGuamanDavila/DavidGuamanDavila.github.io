@@ -23,6 +23,7 @@ import buoysI from "/src/assets/img/gazebo_acuatic_markers_annotation.png"
 import boat from "/src/assets/img/boat.jpg"
 import boatI from "/src/assets/img/boatI.jpg"
 import boatII from "/src/assets/img/boatII.jpeg"
+import njord from "/src/assets/img/njord.jpg"
 
 import blur from "/src/assets/img/bg.svg";
 import PortfolioCard from "@/components/PortfolioCard.astro";
@@ -84,6 +85,22 @@ let title = Astro.props;
 			id="asv"
 		>
 			<Subtitle text="Iceberg ASV" />
+			<PortfolioCard
+				img={njord}
+				alt={title}
+				reposite="https://github.com/IcebergASV/general/blob/main/yolov8_ros/IcebergREADME.md"
+				title="Computer Vision YOLOv8 and ROS2"
+				badgeProps={[
+					{ text: "Robotics Operating System 2" },
+					{ text: "Python" },
+					{ text: "GitHub" },
+					{ text: "VS Code" },
+				]}
+				badgeLinkProps={[]}
+				description={`
+				Real-time object detection with ROS2, based on YOLOv8 and PyTorch tailored for Iceberg ASV using Intel RealSense D435.
+				`}
+			/>
 			<PortfolioCard
 				img={boat}
 				alt={title}
@@ -458,8 +475,8 @@ let title = Astro.props;
 				badgeProps={[{ text: "Arduino" }, { text: "Python" }]}
 				badgeLinkProps={[]}
 				description={`
-				The ECE 4400 Data Structures Showcase repository explores essential and efficient data structures, emphasizing recursion, generic programming, 
-				and modularity. It focuses on procedural and data abstraction, alongside precise documentation for optimal software development. 
+				The ENGI 1020 Intro to Programming Showcase repository features Python fundamentals and Arduino-based labs. It covers conditional logic, functions, loops, 
+				and variable scope, applying these concepts to microcontroller projects with sensors and actuators.
 				`}
 			/>
 
@@ -467,7 +484,7 @@ let title = Astro.props;
 				img={arduino}
 				alt={title}
 				reposite="https://github.com/DavidGuamanDavila/TriviaGame"
-				title="ECE 1020 Trivia Grame"
+				title="ECE 1020 Trivia Game"
 				badgeProps={[{ text: "Arduino" }, { text: "Python" }]}
 				badgeLinkProps={[]}
 				description={`
