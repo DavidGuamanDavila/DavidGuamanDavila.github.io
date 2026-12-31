@@ -20,7 +20,6 @@ The primary motivation behind creating this website was to establish a professio
 
 - **Certifications:** A showcase of my certifications and continued education efforts. This area highlights my commitment to professional development and staying current with the latest technologies and methodologies in cybersecurity, robotics, and computer vision.
 
-- **Resume:** A downloadable version of my resume, providing a succinct summary of my skills, experience, and educational background. This feature allows potential employers or collaborators to quickly assess my qualifications and fit for their needs.
 
 
 ## Technologies Used
