@@ -5,11 +5,9 @@ import { Picture,Image } from 'astro:assets';
 import blur from '/src/assets/img/bg.svg';
 import me from '/src/assets/img/antondavidguamandavila.jpeg'
 import Button from '@/components/Button.astro';
-import DownloadButton from '@/components/DownloadButton.astro';
 import linkedin from '/src/assets/img/linkedin.svg'
 import github from '/src/assets/img/github.svg';
 import tvs  from '/src/assets/img/tv-1.svg';
-import resume  from '/src/assets/img/resume.svg';
 import explore  from '/src/assets/img/explore.svg';
 ---
 <html lang='en'>
@@ -35,9 +33,9 @@ import explore  from '/src/assets/img/explore.svg';
 
 				<div class='text-xl font-light lg:max-w-6xl mt-5'>
 					<blockquote>
-						Welcome to my website, where you can delve into my resume, explore my work experience, review my certifications, 
-						and browse through my portfolio. Currently, I am a cloud security intern at Nasdaq. Beyond academia, 
-						I'm contributing to the development of an Autonomous Surface Vehicle (ASV), while also learning ROS2 and working towards my AWS Certified Security Specialty. 
+						Welcome to my website, where you can explore my work experience, review my certifications,
+						and browse through my portfolio. Currently, I am a software developer intern at Nasdaq. Beyond academia, 
+						I'm contributing to the development of an Autonomous Surface Vehicle (ASV), while also learning ROS2 and Gitlab CI/CD. 
 						At the heart of it all, I thrive on tackling challenging problems and am deeply passionate about my work!
 					</blockquote>
 				</div>
@@ -68,17 +66,7 @@ import explore  from '/src/assets/img/explore.svg';
 									/>
 									<Button text="Visit me on LinkedIn" link="https://www.linkedin.com/in/anton-david-guaman-davila/" />
 								</li>
-								<li class="mb-6">
-									<Image
-										class='inline-block w-6 lg:w-8 mr-4'
-										src={resume}
-										width='40'
-										height='40'
-										alt='Anton David Guaman Davilas linkedin'
-									/>
-									<DownloadButton text="Download Resume" link="/src/assets/Anton_David_Guaman_Davila_Resume.pdf" />
-								</li>
-								<li class="mb-6">
+												<li class="mb-6">
 									<Image
 										class='inline-block w-6 lg:w-8 mr-4'
 										src={explore}
